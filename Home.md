@@ -7,8 +7,11 @@
   * OpenData
 * Création de cartes topographiques
 * Outil de question réponse (http://www.quora.com/What-are-some-open-source-question-answer-applications-like-Quora) https://en.wikipedia.org/wiki/List_of_question-and-answer_websites  https://en.wikipedia.org/wiki/Knowledge_base
+
 # User stories
+
 ## Matériel
+
 * Liste du matériel dans le local
 * État des tentes, du matériel de campisme et de cuisine
 ## Gestion des menus
@@ -19,8 +22,11 @@
 * Renseigner ses informations d'unité
 * Imprimer une liste de course
 * Fixer les jours de course et donner une liste de course avant le départ en camp
+
 ## Covoiturage
+
 ## Autour de mon camp
+
 ## Création de cartes topographiques
 
 # Solutions techniques envisagées
@@ -36,7 +42,9 @@
   * http://www.quora.com/Web-Scraping/How-can-I-pull-information-from-Wikipedia-on-a-regularly-updated-basis-to-use-on-my-website
 * Récupération de data OpenData
 * Python django (lqdn et regards citoyens)
+
 # Ressources utiles
+
 ## data.gouv.fr
 * Coordonnées des médecins
 * Coordonnées DDJS
@@ -44,10 +52,13 @@
 * Autorisation de faire du feu
 * Evacuation des Déchets
 * Eau
+
 ## OpenFoodFacts
 * Liste exhaustive d'ingrédients
 * Allergie alimentaire
+
 ## Contacts
+
 ### Autorités
 * DDJS d’accueil
 * Gendarmerie
@@ -58,6 +69,7 @@
 * Consulat
 * Commissaire international du pays
 * Partenaire local
+
 ### Secours
 * Pompiers
 * SAMU
@@ -67,12 +79,14 @@
 * Centre antipoison
 * Pharmacie
 * Dentiste
+
 ### Commerces
 * Supermarché 1
 * Supermarché 2
 * Boulangerie
 * Epicerie
 * Boucherie
+
 ### Contacts utiles
 * Paroisse
 * Scierie
