@@ -42,7 +42,11 @@
   * http://www.quora.com/Web-Scraping/How-can-I-pull-information-from-Wikipedia-on-a-regularly-updated-basis-to-use-on-my-website
 * Récupération de data OpenData
 * Python django (lqdn et regards citoyens)
-
+* http://fr.wikipedia.org/wiki/Zope & http://www.zope.org/
+* http://fr.wikipedia.org/wiki/Plone & http://en.wikipedia.org/wiki/Plone_%28software%29
+* http://en.wikipedia.org/wiki/Django-cms
+* http://en.wikipedia.org/wiki/MoinMoin
+* http://en.wikipedia.org/wiki/Odoo
 # Ressources utiles
 
 ## data.gouv.fr
