@@ -7,6 +7,7 @@
   * OpenData
 * Création de cartes topographiques
 * Outil de question réponse (http://www.quora.com/What-are-some-open-source-question-answer-applications-like-Quora) https://en.wikipedia.org/wiki/List_of_question-and-answer_websites  https://en.wikipedia.org/wiki/Knowledge_base
+* Outil de covoiturage
 
 # User stories
 
